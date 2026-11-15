@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "oh-my-hermes-crossprocess-lock",
+  "original_repository": "witt3rd/oh-my-hermes",
+  "legacy_sources": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/data/assessment-candidate-batches/2026-11-12-27.json",
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/omh-stale-lock-s2/CONTRIBUTION_HANDOFF.md"
+  ],
+  "title": "Prevent duplicate plan-lock acquisition during stale recovery",
+  "work_state": "DELIVERED",
+  "next_action": "No engineering or outreach while owner_control is PAUSE; no maintenance commitment",
+  "source_revision": "3b06e33ae67b202b342989b484f08143e65e250d",
+  "native_evidence": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/omh-stale-lock-s2/native-contribution.patch",
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/omh-stale-lock-s2/CONTRIBUTION_HANDOFF.md"
+  ],
+  "work_branches": [],
+  "external_prs": [
+    "https://github.com/witt3rd/oh-my-hermes/pull/28"
+  ],
+  "last_event_id": null
+}
